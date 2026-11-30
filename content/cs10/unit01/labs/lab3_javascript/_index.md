@@ -231,10 +231,18 @@ if (isLoggedIn == true) {
 }
 ```
 
+💻 **Change display attribute of the expanded div.**
+```javascript
+expandDiv.style.default = "block";
+```
+
+
 💻 **Change the text of the button based on the status.** Reference the below example to change the text of the button. You will need to consider how you get the button.
 ```javascript
-button.textContent = "⬇️ Click to open"
+button.textContent = "⬇️ Click to open";
 ```
+
+
 
 
 💻 **Style is nicely in `styles.css`** 
