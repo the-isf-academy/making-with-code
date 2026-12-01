@@ -229,7 +229,7 @@ if (isLoggedIn == true) {
 }
 ```
 
-
+ 
 
 💻 **Change the text of the button based on the status.** Reference the below example to change the text of the button. You will need to consider how you get the button.
 ```javascript
