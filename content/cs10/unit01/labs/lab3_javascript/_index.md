@@ -208,15 +208,13 @@ Reveled text.
 ```javascript{linenos=table}
 function expand() {
     const expandDiv = document.querySelector(".expand-div");
-    const expandedDivStyle = window.getComputedStyle(expandDiv);
-
-    console.log(expandedDivStyle.display) 
+    console.log(expandDiv.style.display)
 }
 ```
 - `const` is a type of Javascript variable 
 - `line 2` - creates a variable that stores the HTML element with the class `expand-div`. 
-- `line 3` - creates a variable that stores its CSS style with `window.getComputedStyle()`
-- `line 5` - prints to the console the element's display 
+- `line 3` - prints to the console of the value of its display attribute
+  - when something is hidden it's `display: none`, when it's shown it's `display: block`
 
 
 💻 **Reference this is an example of conditional statements in javascript to create the toggle behavior.**
@@ -231,10 +229,6 @@ if (isLoggedIn == true) {
 }
 ```
 
-💻 **Change display attribute of the expanded div.**
-```javascript
-expandDiv.style.default = "block";
-```
 
 
 💻 **Change the text of the button based on the status.** Reference the below example to change the text of the button. You will need to consider how you get the button.
