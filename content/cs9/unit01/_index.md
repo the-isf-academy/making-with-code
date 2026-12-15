@@ -1,9 +1,9 @@
 ---
 title: "Unit 01: Data Science"
 bookFlatSection: False
-bookCollapseSection: true
+bookCollapseSection: false
 # weight: 20
-draft: true
+# draft: true
 ---
 
 <!-- ## Programming:

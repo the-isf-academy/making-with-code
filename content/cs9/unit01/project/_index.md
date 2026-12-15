@@ -9,6 +9,8 @@ The final project for this unit will be a research project. Working with the dat
 
 To be successful in this project, you should **find a topic that is both interesting to you and answerable** (at least in part) with data from your chosen dataset. Your teachers will help you make sure your project hypothesis achieves that. 
 
+<!-- 
+
 
 ---
 
@@ -431,3 +433,7 @@ no_duplicates_df.head()
 |     0 | John |   20 |
 |     1 | Paul       |    23 |
 |     2 | Ringo               |    28 |
+
+
+
+ -->

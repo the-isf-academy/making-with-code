@@ -7,7 +7,7 @@ Title: "[Data Collection]"
 
 # Data Collection Guides
 
-From the left menu, select whichever service you would like to analyze! Then, follow the instructions to download your data. The downloads from Spotify and Youtube may take up to 30 days before you can download them.
+From the left menu, select whichever service you would like to analyze! Then, follow the instructions to download your data. The downloads from Spotify and Youtube may take up to 30 days before you can download it.
 
 Once you've successfully downloaded your data, upload it to your Google Drive.
 
