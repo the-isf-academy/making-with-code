@@ -9,7 +9,7 @@ This is a walkthrough to downloading your Instagram watch history.
 
 
 <!-- {{< figure src="images/courses/cs9/unit01/netflix_download.gif" width="100%" >}} -->
-> 0. **Go to [accountcenter.instgram.com](https://accountscenter.instagram.com/info_and_permissions/) and log in.** 
+> 0. **Go to [accountscenter.instagram.com](https://accountscenter.instagram.com/info_and_permissions/) and log in.** 
 > 0. **Select `Export your information`.**
 > 0. **Select `Create export` .**
 > 0. **Select your Instagram account .**
