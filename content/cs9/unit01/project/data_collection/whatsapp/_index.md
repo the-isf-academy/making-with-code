@@ -19,7 +19,7 @@ This is a walkthrough to downloading your Whatsapp watch history.
 > 0. **Open the Whatsapp app on your phone**
 > 0. **Select a chat.** 
 > 0. **Open the chat settings by clicking the name of the chat at the top of the screen.**
-> 0. **Scroll down and select `More > Export Chat`.**
+> 0. **Scroll down and select `More > Export Chat` and `without media`.**
 > 0. **Move the file to your Google Drive**
 
 
